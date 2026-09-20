@@ -1,0 +1,7 @@
+{
+  "name": "FluidmotionTV - Fluid Motion of the Future",
+  "description": "Sovereign infrastructure, Dragon 9 temporal protocol, and independent media production workspace for Timothy Mark Dwen.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
